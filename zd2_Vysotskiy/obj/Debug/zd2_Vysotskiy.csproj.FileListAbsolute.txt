@@ -1,0 +1,15 @@
+C:\Users\305-8\Desktop\Высоцкий\zd2_Vysotskiy\obj\Debug\zd2_Vysotskiy.csproj.AssemblyReference.cache
+C:\Users\305-8\Desktop\Высоцкий\zd2_Vysotskiy\obj\Debug\MainWindow.g.cs
+C:\Users\305-8\Desktop\Высоцкий\zd2_Vysotskiy\obj\Debug\App.g.cs
+C:\Users\305-8\Desktop\Высоцкий\zd2_Vysotskiy\obj\Debug\zd2_Vysotskiy_MarkupCompile.cache
+C:\Users\305-8\Desktop\Высоцкий\zd2_Vysotskiy\obj\Debug\zd2_Vysotskiy_MarkupCompile.lref
+C:\Users\305-8\Desktop\Высоцкий\zd2_Vysotskiy\bin\Debug\zd2_Vysotskiy.exe.config
+C:\Users\305-8\Desktop\Высоцкий\zd2_Vysotskiy\bin\Debug\zd2_Vysotskiy.exe
+C:\Users\305-8\Desktop\Высоцкий\zd2_Vysotskiy\bin\Debug\zd2_Vysotskiy.pdb
+C:\Users\305-8\Desktop\Высоцкий\zd2_Vysotskiy\obj\Debug\MainWindow.baml
+C:\Users\305-8\Desktop\Высоцкий\zd2_Vysotskiy\obj\Debug\zd2_Vysotskiy.g.resources
+C:\Users\305-8\Desktop\Высоцкий\zd2_Vysotskiy\obj\Debug\zd2_Vysotskiy.Properties.Resources.resources
+C:\Users\305-8\Desktop\Высоцкий\zd2_Vysotskiy\obj\Debug\zd2_Vysotskiy.csproj.GenerateResource.cache
+C:\Users\305-8\Desktop\Высоцкий\zd2_Vysotskiy\obj\Debug\zd2_Vysotskiy.csproj.CoreCompileInputs.cache
+C:\Users\305-8\Desktop\Высоцкий\zd2_Vysotskiy\obj\Debug\zd2_Vysotskiy.exe
+C:\Users\305-8\Desktop\Высоцкий\zd2_Vysotskiy\obj\Debug\zd2_Vysotskiy.pdb
